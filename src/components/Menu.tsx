@@ -9,14 +9,7 @@ import {
   IonMenuToggle,
   IonNote,
 } from '@ionic/react';
-import {
-  heartOutline,
-  heartSharp,
-  mailOutline,
-  mailSharp,
-  paperPlaneOutline,
-  paperPlaneSharp,
-} from 'ionicons/icons';
+import { mailOutline, mailSharp, personAddOutline, personAddSharp } from 'ionicons/icons';
 import { useLocation } from 'react-router-dom';
 import './Menu.css';
 
@@ -28,12 +21,9 @@ interface AppPage {
 }
 
 const appPages: AppPage[] = [
-  { title: 'Contato', url: '/page/inbox', iosIcon: mailOutline, mdIcon: mailSharp },
-  { title: 'Mande para amigos', url: '/page/outbox', iosIcon: paperPlaneOutline, mdIcon: paperPlaneSharp },
-  { title: 'A Favorita', url: '/page/favorites', iosIcon: heartOutline, mdIcon: heartSharp },
-
+  { title: 'Contatos', url: '/folder/contatos', iosIcon: mailOutline, mdIcon: mailSharp },
+  { title: 'Cadastro', url: '/Login', iosIcon: personAddOutline, mdIcon: personAddSharp },
 ];
-
 
 const Menu: React.FC = () => {
   const location = useLocation();
@@ -44,8 +34,8 @@ const Menu: React.FC = () => {
         <IonList id="inbox-list">
           <IonListHeader>Clube da Aletita</IonListHeader>
           <IonNote>Clube exclusivo para quem gosta da mais +</IonNote>
-          {appPages.map((appPage, index) => (
-            <IonMenuToggle key={index} autoHide={false}>
+          {appPages.map((appPage) => (
+            <IonMenuToggle key={appPage.url} autoHide={false}>
               <IonItem
                 className={location.pathname === appPage.url ? 'selected' : ''}
                 routerLink={appPage.url}

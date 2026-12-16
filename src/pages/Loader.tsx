@@ -4,7 +4,7 @@ import './Loader.css';
 
 export const Loader: React.FC = () => {
   return (
-    <div className='centro'>
+    <div className="centro">
       <IonSpinner />
     </div>
   );

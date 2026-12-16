@@ -3,6 +3,7 @@ import { IonReactRouter } from '@ionic/react-router';
 import { Navigate, Route } from 'react-router-dom';
 
 import Menu from './components/Menu';
+import Cadastrados from './pages/Cadastrados';
 import { Loader } from './pages/Loader';
 import Login from './pages/Login';
 import Page from './pages/Page';
@@ -49,12 +50,13 @@ const App: React.FC = () => {
         <IonSplitPane contentId="main">
           <Menu />
           <IonRouterOutlet id="main">
-            <Route path="/" element={<Navigate to="/folder/Inbox" replace />} />
+            <Route path="/" element={<Navigate to="/folder/contatos" replace />} />
             <Route path="/folder/:name" element={<Page />} />
-            <Route path="/loader" element={<Loader />}/>
-            <Route path="/Login" element={<Login />}/>
-            <Route path="/Register" element={<Register />}/>
-            <Route path="/Teste" element={<Teste />}/>
+            <Route path="/loader" element={<Loader />} />
+            <Route path="/Login" element={<Login />} />
+            <Route path="/Register" element={<Register />} />
+            <Route path="/cadastrados" element={<Cadastrados />} />
+            <Route path="/Teste" element={<Teste />} />
           </IonRouterOutlet>
         </IonSplitPane>
       </IonReactRouter>

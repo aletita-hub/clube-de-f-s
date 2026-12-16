@@ -1,0 +1,27 @@
+.cadastrados-content {
+  --padding-bottom: 24px;
+}
+
+.cadastrados-list {
+  width: min(100% - 32px, 640px);
+  margin: 24px auto;
+}
+
+.cadastrados-list ion-card {
+  margin: 0 0 16px;
+}
+
+.cadastrados-list ion-button {
+  margin: 8px 0;
+}
+
+.registration-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding-top: 8px;
+}
+
+.registration-actions ion-button {
+  margin: 0;
+}

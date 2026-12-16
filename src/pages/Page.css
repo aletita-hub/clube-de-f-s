@@ -1,7 +1,24 @@
-.botao-login {
-    display: flex;
-    justify-content: center;    
-    align-items: center;
-    height: 100vh;
-}   
-    
+.contact-card {
+  width: min(100% - 32px, 480px);
+  margin: 24px auto;
+}
+
+.session-card {
+  width: min(100% - 32px, 480px);
+  margin: 24px auto 0;
+}
+
+.session-card ion-card-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.session-card ion-button {
+  margin-inline-start: auto;
+}
+
+.session-error {
+  width: min(100% - 32px, 480px);
+  margin: 16px auto;
+}

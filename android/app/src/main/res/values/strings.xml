@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Clube da Aletita</string>
+    <string name="title_activity_main">Clube da Aletita</string>
+    <string name="package_name">com.alexiasouza.clubealetita</string>
+    <string name="custom_url_scheme">com.alexiasouza.clubealetita</string>
+</resources>
